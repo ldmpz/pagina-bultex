@@ -1,0 +1,116 @@
+.page {
+    min-height: 100vh;
+}
+
+.hero {
+    background: linear-gradient(135deg, var(--color-primary-800) 0%, var(--color-primary-600) 100%);
+    color: white;
+    padding: var(--spacing-4xl) var(--spacing-lg);
+    text-align: center;
+}
+
+.heroContainer {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.heroTitle {
+    font-size: var(--text-5xl);
+    font-weight: var(--font-extrabold);
+    margin-bottom: var(--spacing-md);
+}
+
+.heroSubtitle {
+    font-size: var(--text-xl);
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.content {
+    padding: var(--spacing-4xl) var(--spacing-lg);
+}
+
+.container {
+    max-width: var(--container-xl);
+    margin: 0 auto;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-3xl);
+    align-items: start;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+}
+
+.successMessage {
+    padding: var(--spacing-md);
+    background-color: var(--color-success-light);
+    color: var(--color-success);
+    border-radius: var(--radius-md);
+    font-weight: var(--font-medium);
+}
+
+.errorMessage {
+    padding: var(--spacing-md);
+    background-color: var(--color-error-light);
+    color: var(--color-error);
+    border-radius: var(--radius-md);
+    font-weight: var(--font-medium);
+}
+
+.infoSection {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+}
+
+.infoCard {
+    transition: transform var(--transition-base);
+}
+
+.infoCard:hover {
+    transform: translateY(-2px);
+}
+
+.infoContent {
+    text-align: center;
+    padding: var(--spacing-2xl);
+}
+
+.infoIcon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    border-radius: var(--radius-full);
+    background-color: var(--color-primary-100);
+    color: var(--color-primary-600);
+    margin-bottom: var(--spacing-md);
+}
+
+.infoTitle {
+    font-size: var(--text-xl);
+    font-weight: var(--font-semibold);
+    margin-bottom: var(--spacing-sm);
+}
+
+.infoText {
+    color: var(--color-text-secondary);
+    margin-bottom: var(--spacing-xs);
+}
+
+@media (max-width: 768px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .heroTitle {
+        font-size: var(--text-3xl);
+    }
+}

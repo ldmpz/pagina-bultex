@@ -1,0 +1,72 @@
+.inputGroup {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+    width: 100%;
+}
+
+.label {
+    font-size: var(--text-sm);
+    font-weight: var(--font-medium);
+    color: var(--color-text-primary);
+}
+
+.required {
+    color: var(--color-error);
+    margin-left: var(--spacing-xs);
+}
+
+.input,
+.textarea {
+    width: 100%;
+    padding: var(--spacing-sm) var(--spacing-md);
+    font-family: var(--font-body);
+    font-size: var(--text-base);
+    color: var(--color-text-primary);
+    background-color: var(--color-background);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    transition: all var(--transition-fast);
+    outline: none;
+}
+
+.input:focus,
+.textarea:focus {
+    border-color: var(--color-primary-500);
+    box-shadow: 0 0 0 3px var(--color-primary-100);
+}
+
+.input:disabled,
+.textarea:disabled {
+    background-color: var(--color-background-tertiary);
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.input.error,
+.textarea.error {
+    border-color: var(--color-error);
+}
+
+.input.error:focus,
+.textarea.error:focus {
+    border-color: var(--color-error);
+    box-shadow: 0 0 0 3px var(--color-error-light);
+}
+
+.textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.errorMessage {
+    font-size: var(--text-sm);
+    color: var(--color-error);
+    margin-top: var(--spacing-xs);
+}
+
+.helperText {
+    font-size: var(--text-sm);
+    color: var(--color-text-secondary);
+    margin-top: var(--spacing-xs);
+}

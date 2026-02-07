@@ -1,0 +1,120 @@
+.footer {
+    background-color: var(--color-secondary-900);
+    color: var(--color-text-inverse);
+    padding: var(--spacing-3xl) 0 var(--spacing-xl);
+    margin-top: var(--spacing-4xl);
+}
+
+.container {
+    max-width: var(--container-xl);
+    margin: 0 auto;
+    padding: 0 var(--spacing-lg);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--spacing-2xl);
+    margin-bottom: var(--spacing-2xl);
+}
+
+.section {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+.sectionTitle {
+    font-size: var(--text-lg);
+    font-weight: var(--font-semibold);
+    margin-bottom: var(--spacing-sm);
+    color: white;
+}
+
+.sectionText {
+    color: var(--color-secondary-300);
+    line-height: 1.6;
+    font-size: var(--text-sm);
+}
+
+.linkList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+}
+
+.link {
+    color: var(--color-secondary-300);
+    text-decoration: none;
+    font-size: var(--text-sm);
+    transition: color var(--transition-fast);
+    display: inline-block;
+}
+
+.link:hover {
+    color: var(--color-primary-400);
+}
+
+.socialLinks {
+    display: flex;
+    gap: var(--spacing-md);
+}
+
+.socialLink {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: var(--radius-full);
+    background-color: var(--color-secondary-800);
+    color: var(--color-secondary-300);
+    transition: all var(--transition-fast);
+}
+
+.socialLink:hover {
+    background-color: var(--color-primary-600);
+    color: white;
+    transform: translateY(-2px);
+}
+
+.divider {
+    height: 1px;
+    background-color: var(--color-secondary-700);
+    margin: var(--spacing-xl) 0;
+}
+
+.bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--spacing-md);
+}
+
+.copyright {
+    color: var(--color-secondary-400);
+    font-size: var(--text-sm);
+}
+
+.bottomLinks {
+    display: flex;
+    gap: var(--spacing-lg);
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+}
